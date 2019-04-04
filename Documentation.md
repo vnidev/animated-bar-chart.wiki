@@ -1,3 +1,36 @@
+## Download and install
+You need to include D3.js, jQuery and bar chart libraries. For D3 and jQuery, visit their web sites or include scripts in your head tag. Copy dist folder to your project and include:
+
+```html
+<link rel="stylesheet" href="./dist/bar.chart.min.css" />
+
+<script src='https://code.jquery.com/jquery-3.3.1.min.js'></script>
+<script src='https://d3js.org/d3.v4.min.js'></script>
+<script src="./dist/jquery.bar.chart.min.js"></script>
+```
+
+## Quick start
+Add div container to your body tag:
+```html
+<div id="chtAnimatedBarChart" class="bcBar"></div>
+```
+
+You need to prepare data for the chart:
+```javascript
+var chart_data = [
+{ "group_name": "Google", "name": "Jan", "value": 26037 },
+{ "group_name": "Google", "name": "Feb", "value": 8597 },
+{ "group_name": "Apple", "name": "Jan", "value": 33102 },
+{ "group_name": "Apple", "name": "Feb", "value": 43426 },
+...
+]
+```
+
+Then you need to initialize the chart:
+```javascript
+$('#chtAnimatedBarChart').animatedBarChart({ data: chart_data });
+```
+
 ## Documentation
 There is a few options that can be used to customize the look of the chart. Configuration of the chart can be done by passing the options you want to define into the animatedBarChart constructor as an object. For example:
 ```javascript
